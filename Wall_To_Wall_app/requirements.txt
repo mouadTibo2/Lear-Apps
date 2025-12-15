@@ -1,0 +1,7 @@
+numpy
+PyQt5
+pandas
+pywin32
+pyinstaller
+openpyxl
+xlrd
